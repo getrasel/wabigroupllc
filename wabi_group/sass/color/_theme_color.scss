@@ -1,0 +1,57 @@
+$primary:#3d9695;
+$secondary:#297cdc;
+$font:#012122;
+$white:rgba(255,255,255,1);
+$border:#E9EAEE;
+$bg:#f3ffff;
+$black:rgba(0,0,0,1);
+$gradiunt: linear-gradient(45deg, $primary , $secondary);
+$transition: all 0.2s ease-in-out;
+$transition-two: all 0.5s ease-in-out;
+$shadow:5px 5px 60px 0px rgba( 45, 19, 106, 0.4);
+$shadow-two: 0px 1px 10px 0px rgba(45, 19, 106, 0.1);
+$shadow-three:0px 5px 15px 0px rgba(45, 19, 106, 0.2);
+
+$open:'Open Sans', sans-serif;
+$roboto:'Roboto', sans-serif;
+$kalam:'Kalam', cursive;
+$frozen: 'frozen', serif;
+$snow: 'Snowinter', sans-serif;
+
+@mixin before {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+}
+
+@mixin button{
+    padding: 12px 30px;
+    text-align: center;
+    background: $secondary;
+    color: $white;
+    font-size: 18px;
+    display: inline-block;
+    overflow: hidden;
+    border-radius: 50px;
+    position: relative;
+    z-index: 5;
+    transition: $transition;
+	&:hover{
+        transition: $transition;
+        &::before{
+            transform: scale(1);
+            transition: $transition;
+        }
+	}
+    &::before{
+        @include before;
+        background: $primary;
+        border-radius: 50px;
+        transform: scaleX(0);
+        transition: $transition;
+        z-index: -1;
+    }
+}

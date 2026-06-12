@@ -1,0 +1,257 @@
+
+@media only screen and (max-width: 1200px){
+  .accept ul li a {
+    width: 150px;
+    height: auto;
+  }
+  .government{
+    padding: 180px 0 80px;
+    height: auto;
+  }
+  .government h2.govtitle{
+    font-size: 38px;
+    line-height: 48px;
+  }
+}
+@media only screen and (max-width: 991px){
+  .navbar-toggler{
+    position: relative;
+    padding: 0;
+    height: 22px;
+    border: none;
+    width: 30px;
+  }
+  .navbar-toggler .bars{
+    width: 100%;
+    height: 2px;
+    position: absolute;
+    top: calc(50% - 1px);
+    right: 0;
+    background: #297cdc;
+    transform: rotate(45deg);
+    transition: all 0.3s ease-in-out;
+  }
+  header.sticky .navbar-toggler .bars{
+    background: #297cdc;
+  }
+  .navbar-toggler .bars:nth-child(2){
+    top: calc(50% - 1px);
+    transform: rotate(0deg);
+    opacity: 0;
+  }
+  .navbar-toggler .bars:nth-child(3){
+    top: calc(50% - 1px);
+    transform: rotate(-45deg);
+  }
+  .navbar-toggler.collapsed .bars{
+    transform: rotate(0);
+    opacity: 1;
+    transition: all 0.3s ease-in-out;
+  }
+  .navbar-toggler.collapsed .bars:first-child{
+    top: 0;
+  }
+  .navbar-toggler.collapsed .bars:nth-child(3){
+    top: calc(100% - 2px);
+  }
+  .navbar-toggler:focus{
+    border: 0;
+    outline: none;
+    box-shadow: none;
+  }
+  .collapsenav {
+    position: absolute;
+    width: 100%;
+    left: 0;
+    top: 100%;
+  }
+  ul.navbar-nav {
+    width: calc(100% - 100px);
+    margin:0px auto;
+    text-align: center;
+    padding: 10px 0;
+    background: #297cdc;
+  }
+  header.sticky nav.navbar .collapsenav ul li.nav-item a.nav-link, header nav.navbar .collapsenav ul li.nav-item a.nav-link, .innerpage header nav.navbar .collapsenav ul li.nav-item a.nav-link{
+    color: #ffffff;
+  }
+  header nav.navbar a.navbar-brand{
+    width: 150px;
+  }
+  header nav.navbar .collapsenav ul li.nav-item {
+    padding: 0px 15px;
+  }
+  header.sticky nav.navbar .collapsenav ul li.nav-item a.nav-link.active, header.sticky nav.navbar .collapsenav ul li.nav-item a.nav-link:hover, header nav.navbar .collapsenav ul li.nav-item a.nav-link.active, header nav.navbar .collapsenav ul li.nav-item a.nav-link:hover, .innerpage header nav.navbar .collapsenav ul li.nav-item a.nav-link.active, .innerpage header nav.navbar .collapsenav ul li.nav-item a.nav-link:hover{
+    color: #012122;
+  }
+  .banner .banner_img img{
+    width: 100%;
+    height: auto;
+  }
+
+  .banner .banner_area h1 {
+    font-size: 48px;
+    line-height: 60px;
+}
+.banner .banner_area p {
+  font-size: 18px;
+}
+.feature_area, .about .about_img{
+  padding-left: 0;
+  margin-top: 20px;
+}
+.about .about_img .img_area img, .about .about_img .img_area{
+  max-width: 500px;
+}
+.about .about_img .our_mission{
+  left: unset;
+  right: 0;
+}
+.testimonial .slick-arrow{
+  right: 50%;
+}
+.testimonial .slick-arrow.slick-next, .testimonial .slick-arrow.slick-prev{
+  top: unset;
+  bottom: -60px;
+}
+.testimonial .slick-arrow.slick-prev{
+  right: calc(50% + 40px);
+  transform: rotate(270deg);
+}
+.testimonial .slick-arrow.slick-next{
+  right: calc(50% - 40px);
+  transform: rotate(270deg);
+}
+.faq .faq_area .faq_img{
+  padding-left: 0;
+}
+.help_seciton .help_inside{
+  grid-template-columns: repeat(1, 1fr);
+}
+  .about .about_items ul li {
+    display: block;
+  }
+
+  .accept ul{
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 40px;
+  }
+  .government{
+    padding: 120px 0 60px;
+    height: 400px;
+  }
+  .government h2.govtitle {
+    font-size: 28px;
+    line-height: 38px;
+  }
+  .government .gov_banner{
+    height: 100%;
+  }
+}
+
+
+@media only screen and (max-width: 767px){
+  .banner{
+    height: auto;
+  }
+  .banner .banner_img {
+    height: 300px;
+    margin-top: 20px;
+}
+  .banner .banner_img img {
+    height: 100%;
+    right: 0;
+    position: relative;
+    object-fit: contain;
+  }
+  .aboutp_section h2{
+    font-size: 34px;
+    line-height: 45px;
+  }
+  .banner .banner_area, .aboutp_section h2{
+    padding-right: 0;
+  }
+  .scrolltop{
+    right: 0;
+  }
+  .faq .faq_area .faq_img{
+    transform: translate(0) !important;
+    margin-top: 30px;
+  }
+  .contact .contact_area form .form_area{
+    flex-direction: column;
+    gap: 0;
+  }
+  .about_banner{
+    padding: 180px 0px 80px;
+  }
+  .mission h3.mstitle{
+    font-size: 36px;
+  }
+  .naics_des ul li{
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .naics_des ul li p span{
+    display: block;
+  }
+  .naics_des ul li.desktop{
+    display: none;
+  }
+  .naics_des ul li p:first-child{
+    margin-bottom: 15px;
+  }
+}
+
+
+@media only screen and (max-width: 575px){
+  .banner .banner_area h1{
+    font-size: 38px;
+    line-height: 45px;
+  }
+  .banner .banner_area p, .about_banner .about_bn_area p, .aboutp_section p {
+    font-size: 16px;
+    line-height: 28px;
+  }
+  .feature_area h2, .section_title h2, .aboutp_section h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+  .about_banner .about_bn_area h2{
+    font-size: 32px;
+  }
+  .about_banner{
+    padding: 140px 0 60px;
+  }
+  .about, .aboutp_section, .services, .testimonial{
+    padding: 80px 0;
+  }
+  .section_title .section_text{
+    font-size: 18px;
+  }
+  .aboutp_section .aboutp_img{
+    height: auto;
+    margin: 30px 0 30px;
+  }
+  .shape_about{
+    display: none;
+  }
+  .faq_shape{
+    opacity: 0.08;
+  }
+  .feature .feature_iteminside {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .feature .feature_iteminside .feature_item.mt30 {
+    top: 0px;
+  }
+
+  footer ul.social {
+    margin-top: 15px;
+    text-align: left;
+  }
+  footer ul.social li{
+    padding-left: 0;
+  }
+  
+}
